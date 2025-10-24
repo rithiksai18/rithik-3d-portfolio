@@ -1,0 +1,13 @@
+/* src/App.css */
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  /* This sets the background color of your 3D world */
+  background-color: #111a21; 
+}
